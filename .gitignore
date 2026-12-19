@@ -1,0 +1,14 @@
+# Secrets - never commit
+.env
+**/.env
+*.env.local
+
+# Assessment brief (not part of the solution)
+Califnco_Software_Developer_Round_1.pdf
+
+# Common build / OS files
+node_modules/
+build/
+dist/
+.DS_Store
+Thumbs.db
